@@ -185,8 +185,8 @@ export const works = [
     font: "Consolas · Tahoma",
     stack: ["Unity 6", "C#", "URP", "Python", "GitHub Actions"],
     repo: GH + "oussamaboukenze/patch-room",
-    // Dépôt privé : le bouton propose le code sur demande. Passe à false si tu le rends public.
-    repoPrivate: true,
+    // Mets repoPrivate: true si le dépôt redevient privé (le bouton proposera le code sur demande).
+    repoPrivate: false,
   },
   {
     id: "agriwatch",
