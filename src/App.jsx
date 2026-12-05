@@ -3,6 +3,7 @@ import Home from "./components/Home.jsx";
 import About from "./components/About.jsx";
 import Resume from "./components/Resume.jsx";
 import Work from "./components/Work.jsx";
+import Certifications from "./components/Certifications.jsx";
 import { profile } from "./data/portfolio.js";
 
 export default function App() {
@@ -13,6 +14,7 @@ export default function App() {
         <Home />
         <About />
         <Resume />
+        <Certifications />
         <Work />
       </main>
       <footer className="footer" id="contact">

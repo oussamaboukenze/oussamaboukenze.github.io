@@ -41,11 +41,59 @@ export const experience = [
   { year: "2021", title: "Green Power World · Stage BTS", text: "Réalisation et optimisation du site vitrine de l'agence." },
 ];
 
+// Resume : les certifications les plus fortes (la liste complète est dans certGroups, plus bas).
 export const certifications = [
+  { year: "2026", title: "AZ-400 Certification Preparation", text: "Spécialisation · LearnKartS (Coursera)" },
+  { year: "2026", title: "Learn Spring Boot in 100 Steps", text: "Spécialisation · Packt (Coursera)" },
+  { year: "2026", title: "Microservice Architectures", text: "Vanderbilt University (Coursera)" },
   { year: "2026", title: "Oracle Fusion AI Agent Studio", text: "Oracle" },
-  { year: "2025", title: "React Basics, React Native", text: "Meta" },
-  { year: "2025", title: "Introduction to Big Data", text: "UC San Diego" },
-  { year: "2025", title: "Agile", text: "Google" },
+];
+
+// Section "Certifications" : tous les certificats Coursera, regroupés par thème.
+// url = lien de vérification public du certificat.
+const V = "https://www.coursera.org/account/accomplishments/verify/";
+const S = "https://www.coursera.org/account/accomplishments/specialization/";
+export const certStats = { specializations: 2, courses: 16 };
+export const certGroups = [
+  {
+    theme: "Java & Spring Boot",
+    items: [
+      { title: "Learn Spring Boot in 100 Steps — Beginner to Expert", org: "Packt", date: "nov. 2026", url: S + "XDSKVHSU5FE1", specialization: true },
+      { title: "Spring Boot Foundations", org: "Packt", date: "nov. 2026", url: V + "1XM19SH71TFG" },
+      { title: "Testing and Advanced REST with Spring Boot", org: "Packt", date: "nov. 2026", url: V + "YM9GV3B4RZJX" },
+      { title: "Advanced Spring Concepts and Functional Programming", org: "Packt", date: "nov. 2026", url: V + "LICTZDW0TPLW" },
+      { title: "Zero to Hero: Master Java Spring Boot & JPA with Projects", org: "Packt", date: "nov. 2026", url: V + "2XZBHFVQWW3I" },
+    ],
+  },
+  {
+    theme: "Azure DevOps",
+    items: [
+      { title: "AZ-400 Certification Preparation", org: "LearnKartS", date: "nov. 2026", url: S + "1LEAQQKCOPSB", specialization: true },
+      { title: "Azure DevOps Fundamentals and Agile Project Management", org: "LearnKartS", date: "nov. 2026", url: V + "QM9QXWARK7EN" },
+      { title: "Azure Repos, Git, and GitHub for DevOps Engineers", org: "LearnKartS", date: "nov. 2026", url: V + "R6LAMAER2TA5" },
+      { title: "Azure Pipelines: CI/CD Automation and Release Management", org: "LearnKartS", date: "nov. 2026", url: V + "8P68ZNDYWD04" },
+      { title: "Azure Artifacts, Infrastructure as Code, Pipeline Automation", org: "LearnKartS", date: "nov. 2026", url: V + "FXOLLRFCSA62" },
+      { title: "Azure Deployment Strategies, Containers, AKS, and Monitoring", org: "LearnKartS", date: "nov. 2026", url: V + "WZY04RWZX2HN" },
+      { title: "Azure DevOps Security, Compliance, and Secrets Management", org: "LearnKartS", date: "nov. 2026", url: V + "ZMRAJXZBHA03" },
+    ],
+  },
+  {
+    theme: "Architecture & IA",
+    items: [
+      { title: "Microservice Architectures", org: "Vanderbilt University", date: "nov. 2026", url: V + "THNHSR3L3DFS" },
+      { title: "Introduction to AI and Machine Learning", org: "LearnKartS", date: "nov. 2026", url: V + "ECYUQ1R739A1" },
+      { title: "Oracle Fusion AI Agent Studio", org: "Oracle", date: "2026" },
+    ],
+  },
+  {
+    theme: "Data, Agile, Front & Mobile",
+    items: [
+      { title: "Introduction to Big Data", org: "UC San Diego", date: "avr. 2026", url: V + "0A6C8C6Y60U3" },
+      { title: "Gestion de projet Agile", org: "Google", date: "avr. 2026", url: V + "RJHYUDPS0ZEE" },
+      { title: "React Basics", org: "Meta", date: "déc. 2025", url: V + "EA37QIZ0PITY" },
+      { title: "React Native", org: "Meta", date: "déc. 2025", url: V + "BMNDQWS7F42L" },
+    ],
+  },
 ];
 
 export const techTiles = ["Java", "Spring", "Kafka", "Docker", "K8s", "React"];

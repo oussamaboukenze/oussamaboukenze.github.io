@@ -54,6 +54,7 @@ export default function Resume() {
           <Timeline items={experience} />
           <h2>Certifications</h2>
           <Timeline items={certifications} />
+          <a className="certs-more" href="#certifications">Voir les 19 certificats ↓</a>
         </div>
       </div>
     </section>
